@@ -1,0 +1,17 @@
+# Frontend
+Control-Escolar-web/node_modules/
+Control-Escolar-web/.angular/
+Control-Escolar-web/dist/
+Control-Escolar-web/coverage/
+
+# Backend
+Control-Escolar-backend/node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+
+# Sistema
+.DS_Store
+Thumbs.db
